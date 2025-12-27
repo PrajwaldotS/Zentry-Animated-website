@@ -1,0 +1,14 @@
+const Button = ({title , id , leftIcon , containerClassName}) => {
+  return (
+    <button id={id} className={`group relative z-10 w-fit cursor-pointer overflow-hidden rounded-full px-7 py-3 text-black ${containerClassName}`}>
+      {leftIcon}
+      <span className='relative incline-flex overflow-hidden font-general text-xs uppercase'>
+        <div>
+            {title}
+        </div>
+      </span>
+    </button>
+  )
+}
+
+export default Button
